@@ -1,0 +1,22 @@
+{
+  "name": "node-websocket-starter",
+  "version": "1.0.0",
+  "description": "Simple WebSocket service with TypeScript",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js"
+  },
+  "keywords": ["websocket", "typescript", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@types/ws": "^8.5.8",
+    "typescript": "^5.2.2"
+  }
+}
